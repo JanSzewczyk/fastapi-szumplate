@@ -32,7 +32,7 @@ jobs:
         with:
           fetch-depth: 0 # the tags and the commit history decide the next version
       - name: Set up uv 🐍
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           version: ${{ env.UV_VERSION }}
       - name: Install dependencies ⚙️
